@@ -1,0 +1,6 @@
+{
+  "name": "One Day Late",
+  "description": "An interactive, cinematic belated birthday surprise for a best friend, featuring memories, games, and a personal timeline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
